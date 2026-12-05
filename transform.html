@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>transform</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            height: 100vh;
+            margin: 0;
+            background-color: crimson;
+        }
+
+        .container {
+            margin: 20px;
+            display: inline-block;
+
+        }
+
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            margin-bottom: 10px;
+            display: inline-block;
+            text-align: center;
+            line-height: 100px;
+            color: white;
+            font-weight: bold;
+            transition: 0.05s;
+        }
+
+        .box:hover {
+            background-color: blue;
+        }
+
+        .translate {
+            transform: translate(50px, 60px);
+        }
+
+        .rotate {
+            transform: rotate(10deg);
+        }
+
+        .scale {
+            transform: scale(1.5);
+        }
+
+        .skew {
+            transform: skew(20deg, 20deg);
+        }
+
+        .translatex {
+            transform: translatex(100px);
+        }
+
+        .translatey {
+            transform: translateY(10px);
+        }
+
+        .scalex {
+            transform: scale(2);
+        }
+
+        .skewx {
+            transform: skewx(10deg);
+        }
+
+        .skwey {
+            transform: skewy(10deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contariner">
+        <div class="box translate">translate</div>
+    </div>
+    <div class="contariner">
+        <div class="box rotate">rotate</div>
+    </div>
+    <div class="contariner">
+        <div class="box scale">scale</div>
+    </div>
+
+
+    <div class="contariner">
+        <div class="box skew">skew</div>
+    </div>
+
+
+    <div class="contariner">
+        <div class="box translatex">translatex</div>
+    </div>
+
+
+    <div class="contariner">
+        <div class="box translatey">translatey</div>
+    </div>
+
+
+    <div class="contariner">
+        <div class="box scalex">scalex</div>
+    </div>
+     <div class="contariner"><div class="box scaley">scaley</div></div>
+      <div class="contariner"><div class="box skewx">skewx</div></div>
+
+
+     <div class="contariner"><div class="box skewy">skewy</div></div>
+     </body>
+     </html>
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

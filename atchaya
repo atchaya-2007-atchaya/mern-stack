@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+    <head> 
+        <title>document</title>
+    </head>
+ <body>
+    <p>hi this atchaya </p>
+    </body>
+    <form>
+        <label>name:</label>
+        <input type="text">
+    </form>
+
+
+
+</html>

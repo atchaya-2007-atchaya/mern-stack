@@ -1,0 +1,7 @@
+.container{
+    display:flex;
+    flex-wrap: wrap;
+    background-color: aquamarine;
+    gap: 15px;
+    padding:20px;
+}

@@ -1,0 +1,16 @@
+<!doctype>
+<html>
+<head>
+<title><b><Restaurant></B>
+</head>
+<body>
+<h1>restaurant</h1>
+<ol>
+<li>breakfast</li>
+<li>lunch</li>
+<li>evening snacks</li>
+<li>dinner</li>
+</ol>
+</body>
+</html>
+

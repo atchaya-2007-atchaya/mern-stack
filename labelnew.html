@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        label {
+            color: red;
+
+        }
+
+        .com {
+            color: violet;
+
+        }
+
+        #unique {
+            color: orange;
+        }
+
+        input[type="text"] {
+            background-color: green;
+        }
+
+        input[required] {
+            background-color: white;
+        }
+
+        input[readonly] {
+            background-color: gray;
+        }
+    </style>
+
+</head>
+
+<body>
+    <form action="">
+        <fieldset>
+            <legend>personal details</legend>
+            <p> <label for="name">name:</label>
+                <input type="text" name="name" id="" placeholder="enter your full name " required>
+            </p>
+
+            <p> <label for="age" class="com"> age:</label>
+                <input type="number" name="age" id="" required>
+            </p>
+            <p> <label for="email" class="com">email;</label>
+                <input type="email" name="email" id="" readonly value="atchuugmail.com">
+            </p>
+            <p><label for="pass" id="uniq">password:</label>
+                <input type="password" name="pass" id=""><br><br>
+
+                <button type="submit">register</button>
+            </p>
+
+
+        </fieldset>
+    </form>
+</body>
+
+</html>

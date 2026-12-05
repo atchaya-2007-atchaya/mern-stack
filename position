@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+        <title>position</title>
+        
+            .relative{
+                position: relative;
+                left: 30px;
+                background-color: blue;
+            }
+            .aboslute{
+                position: absolute;
+                top: 100px;
+                right: 20px;
+                background-color: cadetblue;
+            }
+            .fixed{
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                background-color: aqua;
+            }
+            .sticky4{
+                position: sticky;
+                top: 1px;
+                background-color: blue;
+            }
+            .box{
+                width: 150px;
+                padding: 20px;
+                margin: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="relative">relative</div>
+    </body>
+
+</html>
